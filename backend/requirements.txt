@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+sqlalchemy
+asyncpg
+httpx
+tenacity
+cachetools
+sentence-transformers
+numpy
+python-dotenv
+
+# --- dev/test only ---
+pytest
+pytest-asyncio

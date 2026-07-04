@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    @apply bg-canvas dark:bg-canvas-dark text-fg dark:text-fg-dark;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0969da;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #58a6ff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* GitHub-style topic pill */
+.topic-pill {
+  @apply inline-flex items-center rounded-full px-3 py-0.5 text-xs font-medium;
+  @apply bg-[#ddf4ff] text-[#0969da];
+}
+.dark .topic-pill {
+  @apply bg-[#132e42] text-[#58a6ff];
+}
